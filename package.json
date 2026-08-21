@@ -1,0 +1,14 @@
+{
+  "name": "devops-assignment",
+  "version": "1.0.0",
+  "description": "DevOps practical assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "your-existing-version",
+    "pg": "your-existing-version"
+  }
+}
